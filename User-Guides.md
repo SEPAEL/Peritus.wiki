@@ -12,7 +12,7 @@
 [Guia prático - Comparação facial PT.pdf](https://github.com/user-attachments/files/19210974/Guia.pratico.-.Comparacao.facial.PT.pdf)
 
 * Melhoramento de imagens:
-[Guia prático - Melhoramento de imagens.pdf](https://github.com/user-attachments/files/25291181/Guia.pratico.-.Melhoramento.de.imagens.pdf)
+[Guia prático - Melhoramento de imagens.pdf](https://github.com/user-attachments/files/25292801/Guia.pratico.-.Melhoramento.de.imagens.pdf)
 
 **English:**
 Work in progress...
