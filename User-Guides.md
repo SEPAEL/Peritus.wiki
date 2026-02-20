@@ -3,7 +3,7 @@
 [Guia prático - Instalação PT.pdf](https://github.com/user-attachments/files/25297437/Guia.pratico.-.Instalacao.PT.pdf)
 
 * Análise de Conteúdo: 
-[Guia prático - Análise de conteúdo PT.pdf](https://github.com/user-attachments/files/22434155/Guia.pratico.-.Analise.de.conteudo.PT.pdf)
+[Guia prático - Análise de conteúdo PT.pdf](https://github.com/user-attachments/files/25451007/Guia.pratico.-.Analise.de.conteudo.PT.pdf)
 
 * Estimativa de Velocidade: 
 [Guia prático - Estimativa de velocidade PT.pdf](https://github.com/SEPAEL/Peritus/files/13216820/Guia.pratico.-.Estimativa.de.velocidade.PT.pdf)
