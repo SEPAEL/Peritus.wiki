@@ -1,6 +1,6 @@
 **Português:**
 * Instalação: 
-[Guia prático - Instalação PT.pdf](https://github.com/user-attachments/files/25297437/Guia.pratico.-.Instalacao.PT.pdf)
+[Guia prático - Instalação PT.pdf](https://github.com/user-attachments/files/25746252/Guia.pratico.-.Instalacao.PT.pdf)
 
 * Análise de Conteúdo: 
 [Guia prático - Análise de conteúdo PT.pdf](https://github.com/user-attachments/files/25500578/Guia.pratico.-.Analise.de.conteudo.PT.pdf)
